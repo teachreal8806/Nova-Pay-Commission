@@ -1,0 +1,6 @@
+{
+  "name": "NovaPay",
+  "description": "A premier commission management platform designed for modern financial professionals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
